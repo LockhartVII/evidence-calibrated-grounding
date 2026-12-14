@@ -26,4 +26,4 @@ pip install -r requirements.txt
 
 ## Data and Checkpoints
 
-Experiments are conducted on Charades-STA, TACoS, and QVHighlights. The datasets and pretrained model weights are not included.
+Experiments are conducted on Charades-STA, TACoS.The datasets and pretrained model weights are not included.
